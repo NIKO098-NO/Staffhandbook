@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACRP Staff Handbook | Official Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #fafafa;
+            color: #1a1a1a;
+            scroll-behavior: smooth;
+        }
+
+        .mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        /* Subtle grid background */
+        .bg-grid {
+            background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+
+        .section-card {
+            background: white;
+            border: 1px solid #eef2f6;
+            border-radius: 16px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .section-card:hover {
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        .nav-item {
+            position: relative;
+            transition: color 0.3s ease;
+            cursor: pointer;
+        }
+
+        .nav-item::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #2563eb;
+            transition: width 0.3s ease;
+        }
+
+        .nav-item:hover::after {
+            width: 100%;
+        }
+
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* Fixed offset for sticky header */
+        .scroll-mt {
+            scroll-margin-top: 100px;
+        }
+
+        /* Custom Table Styling */
+        .modern-table th {
+            font-weight: 600;
+            color: #64748b;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 16px;
+            border-bottom: 2px solid #f1f5f9;
+        }
+
+        .modern-table td {
+            padding: 16px;
+            vertical-align: middle;
+        }
+
+        /* Active link styling for Sidebar */
+        .active-nav {
+            color: #2563eb !important;
+            font-weight: 700 !important;
+            border-left: 2px solid #2563eb;
+            padding-left: 12px;
+        }
+
+        .toc-link {
+            cursor: pointer;
+            border-left: 2px solid transparent;
+            padding-left: 12px;
+        }
+    </style>
+</head>
+<body class="bg-grid">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-50 w-full bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <div class="w-8 h-8 bg-black rounded flex items-center justify-center text-white font-bold text-sm">A</div>
+                <span class="font-bold tracking-tight text-lg">ACRP <span class="text-blue-600">STAFF</span></span>
+            </div>
+            <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-gray-500">
+                <span data-target="intro" class="nav-item">Intro</span>
+                <span data-target="expectations" class="nav-item">Core</span>
+                <span data-target="organization" class="nav-item">Structure</span>
+                <span data-target="moderation" class="nav-item">Rules</span>
+                <span data-target="events" class="nav-item">Conduct</span>
+            </nav>
+            <div class="flex items-center gap-2">
+                <span class="pill bg-slate-100 text-slate-600">v1.0.0</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="max-w-7xl mx-auto px-6 py-12 flex flex-col lg:flex-row gap-12">
+        
+        <!-- Left Column: Content -->
+        <div class="flex-1 space-y-12">
+            
+            <!-- Hero Section -->
+            <section id="intro" class="scroll-mt">
+                <div class="mb-6 flex items-center gap-3">
+                    <span class="pill bg-blue-50 text-blue-600">Documentation</span>
+                    <span class="text-sm text-gray-400">Updated: Feb 22, 2026</span>
+                </div>
+                <h1 class="text-5xl font-extrabold text-gray-900 tracking-tight leading-tight mb-6">
+                    Atlanta City Roleplay<br>Staff Handbook
+                </h1>
+                <p class="text-xl text-gray-500 max-w-2xl font-light">
+                    The authoritative guide for maintaining order, fairness, and immersion within the ACRP community.
+                </p>
+            </section>
+
+            <!-- Purpose & Scope -->
+            <div class="grid md:grid-cols-2 gap-6">
+                <section id="purpose" class="section-card p-8 scroll-mt">
+                    <div class="text-blue-600 mono text-xs mb-4 font-bold tracking-widest uppercase">§1.0.2 Purpose</div>
+                    <h3 class="text-xl font-bold mb-4">Core Objectives</h3>
+                    <ul class="space-y-3 text-gray-600">
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-blue-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            Define responsibilities and authority
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-blue-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            Establish consistent procedures
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-blue-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            Conflict resolution guidance
+                        </li>
+                    </ul>
+                </section>
+
+                <section id="scope" class="section-card p-8 scroll-mt">
+                    <div class="text-blue-600 mono text-xs mb-4 font-bold tracking-widest uppercase">§1.0.3 Scope</div>
+                    <h3 class="text-xl font-bold mb-4">Applicability</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Applies to all staff: Moderators, Administrators, Senior Staff, and Specialized Roles.
+                    </p>
+                    <div class="p-4 rounded-xl bg-gray-50 border border-gray-100 text-sm text-gray-500 italic">
+                        "Ignorance of policy does not excuse violations."
+                    </div>
+                </section>
+            </div>
+
+            <!-- Expectations -->
+            <section id="expectations" class="scroll-mt">
+                <div class="flex items-center gap-4 mb-8">
+                    <h2 class="text-3xl font-bold">Core Expectations</h2>
+                    <div class="h-px flex-1 bg-gray-200"></div>
+                </div>
+                <div class="grid sm:grid-cols-3 gap-6">
+                    <div class="p-6 section-card text-center">
+                        <div class="w-10 h-10 bg-blue-50 text-blue-600 rounded-lg flex items-center justify-center mx-auto mb-4 font-bold italic">P</div>
+                        <h4 class="font-bold mb-2">Professionalism</h4>
+                        <p class="text-xs text-gray-400 uppercase tracking-tighter">Respect at all times</p>
+                    </div>
+                    <div class="p-6 section-card text-center">
+                        <div class="w-10 h-10 bg-indigo-50 text-indigo-600 rounded-lg flex items-center justify-center mx-auto mb-4 font-bold italic">C</div>
+                        <h4 class="font-bold mb-2">Consistency</h4>
+                        <p class="text-xs text-gray-400 uppercase tracking-tighter">Fair rule enforcement</p>
+                    </div>
+                    <div class="p-6 section-card text-center">
+                        <div class="w-10 h-10 bg-purple-50 text-purple-600 rounded-lg flex items-center justify-center mx-auto mb-4 font-bold italic">R</div>
+                        <h4 class="font-bold mb-2">Responsiveness</h4>
+                        <p class="text-xs text-gray-400 uppercase tracking-tighter">Timely ticket handling</p>
+                    </div>
+                    <div class="p-6 section-card text-center">
+                        <div class="w-10 h-10 bg-green-50 text-green-600 rounded-lg flex items-center justify-center mx-auto mb-4 font-bold italic">C</div>
+                        <h4 class="font-bold mb-2">Confidentiality</h4>
+                        <p class="text-xs text-gray-400 uppercase tracking-tighter">Private discussions</p>
+                    </div>
+                    <div class="p-6 section-card text-center">
+                        <div class="w-10 h-10 bg-orange-50 text-orange-600 rounded-lg flex items-center justify-center mx-auto mb-4 font-bold italic">T</div>
+                        <h4 class="font-bold mb-2">Teamwork</h4>
+                        <p class="text-xs text-gray-400 uppercase tracking-tighter">Staff mutual support</p>
+                    </div>
+                    <div class="p-6 section-card text-center">
+                        <div class="w-10 h-10 bg-red-50 text-red-600 rounded-lg flex items-center justify-center mx-auto mb-4 font-bold italic">I</div>
+                        <h4 class="font-bold mb-2">Integrity</h4>
+                        <p class="text-xs text-gray-400 uppercase tracking-tighter">No authority abuse</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Organization -->
+            <section id="organization" class="section-card p-10 scroll-mt bg-slate-900 text-white border-0">
+                <h2 class="text-3xl font-bold mb-8">Staff Organization</h2>
+                <div class="flex flex-wrap gap-2 mb-12">
+                    <span class="px-3 py-1 bg-white/10 rounded text-[10px] font-bold uppercase tracking-widest">Moderators</span>
+                    <span class="px-3 py-1 bg-white/10 rounded text-[10px] font-bold uppercase tracking-widest">Administrators</span>
+                    <span class="px-3 py-1 bg-white/10 rounded text-[10px] font-bold uppercase tracking-widest text-blue-400">Internal Affairs</span>
+                    <span class="px-3 py-1 bg-white/10 rounded text-[10px] font-bold uppercase tracking-widest">Senior Staff</span>
+                    <span class="px-3 py-1 bg-white/10 rounded text-[10px] font-bold uppercase tracking-widest">Management</span>
+                    <span class="px-3 py-1 bg-white/10 rounded text-[10px] font-bold uppercase tracking-widest">Directors</span>
+                    <span class="px-3 py-1 bg-blue-500 rounded text-[10px] font-bold uppercase tracking-widest">Ownership Board</span>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="space-y-6">
+                        <div>
+                            <p class="text-blue-400 font-bold text-sm uppercase mb-1">Moderators</p>
+                            <p class="text-gray-400 text-sm">Enforce rules, manage reports.</p>
+                        </div>
+                        <div>
+                            <p class="text-blue-400 font-bold text-sm uppercase mb-1">Administrators</p>
+                            <p class="text-gray-400 text-sm">Oversee moderation, resolve escalations.</p>
+                        </div>
+                    </div>
+                    <div class="space-y-6">
+                        <div>
+                            <p class="text-blue-400 font-bold text-sm uppercase mb-1">Senior Staff</p>
+                            <p class="text-gray-400 text-sm">Complex incidents, policy advisory.</p>
+                        </div>
+                        <div>
+                            <p class="text-blue-400 font-bold text-sm uppercase mb-1">Chief Staff</p>
+                            <p class="text-gray-400 text-sm">Final authority on disputes & discipline.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Moderation Table -->
+            <section id="moderation" class="scroll-mt">
+                <h2 class="text-3xl font-bold mb-6">Moderation Matrix</h2>
+                <div class="section-card overflow-hidden">
+                    <table class="w-full modern-table">
+                        <thead>
+                            <tr class="bg-slate-50">
+                                <th>Offense</th>
+                                <th>Action</th>
+                                <th>Context</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-100">
+                            <tr>
+                                <td class="font-bold text-gray-900">RDM</td>
+                                <td><span class="px-2 py-1 bg-yellow-100 text-yellow-700 rounded text-[10px] font-bold">WARN</span></td>
+                                <td class="text-sm text-gray-500 italic">Killing without RP reason</td>
+                            </tr>
+                            <tr>
+                                <td class="font-bold text-gray-900">VDM</td>
+                                <td><span class="px-2 py-1 bg-yellow-100 text-yellow-700 rounded text-[10px] font-bold">WARN</span></td>
+                                <td class="text-sm text-gray-500 italic">Vehicle kills without RP justification</td>
+                            </tr>
+                            <tr>
+                                <td class="font-bold text-gray-900">FRP</td>
+                                <td><span class="px-2 py-1 bg-yellow-100 text-yellow-700 rounded text-[10px] font-bold">WARN</span></td>
+                                <td class="text-sm text-gray-500 italic">Breaking immersion</td>
+                            </tr>
+                            <tr>
+                                <td class="font-bold text-gray-900">NITRP</td>
+                                <td><span class="px-2 py-1 bg-orange-100 text-orange-700 rounded text-[10px] font-bold text-center w-12 inline-block">KICK</span></td>
+                                <td class="text-sm text-gray-500 italic">Disruptive non-RP behavior</td>
+                            </tr>
+                            <tr>
+                                <td class="font-bold text-gray-900">NLR</td>
+                                <td><span class="px-2 py-1 bg-yellow-100 text-yellow-700 rounded text-[10px] font-bold">WARN</span></td>
+                                <td class="text-sm text-gray-500 italic">Returning to death scene</td>
+                            </tr>
+                            <tr>
+                                <td class="font-bold text-gray-900">GTA Driving</td>
+                                <td><span class="px-2 py-1 bg-yellow-100 text-yellow-700 rounded text-[10px] font-bold">WARN</span></td>
+                                <td class="text-sm text-gray-500 italic">Unrealistic driving</td>
+                            </tr>
+                            <tr>
+                                <td class="font-bold text-gray-900">Staff Disrespect</td>
+                                <td><span class="px-2 py-1 bg-red-100 text-red-700 rounded text-[10px] font-bold text-center w-12 inline-block">KICK</span></td>
+                                <td class="text-sm text-gray-500 italic">Requires video proof</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Events & Development -->
+            <section id="events" class="section-card p-10 scroll-mt border-l-4 border-l-blue-600">
+                <h2 class="text-3xl font-bold mb-8 italic">4.0 – Events & Development</h2>
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div>
+                        <h5 class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-4">Operations</h5>
+                        <ul class="space-y-4 text-sm text-gray-600">
+                            <li><span class="font-bold text-gray-900 block">Event Moderation</span> Ensure fairness & compliance at all times.</li>
+                            <li><span class="font-bold text-gray-900 block">Staff Evaluation</span> Periodic reviews & feedback sessions.</li>
+                            <li><span class="font-bold text-gray-900 block">Staff Standards</span> Fairness and immersive experience priority.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-4">Compliance</h5>
+                        <ul class="space-y-4 text-sm text-gray-600">
+                            <li><span class="font-bold text-gray-900 block">Activity Requirements</span> Minimum 35 messages per week.</li>
+                            <li><span class="font-bold text-gray-900 block">Promotion Etiquette</span> Rank requests are strictly prohibited.</li>
+                            <li>
+                                <span class="font-bold text-gray-900 block">Discipline Path</span>
+                                <div class="mt-2 flex items-center gap-2 text-[10px] font-bold text-blue-600">
+                                    <span>3 WARNS</span>
+                                    <span>→</span>
+                                    <span>INFRACTION</span>
+                                    <span>→</span>
+                                    <span>STRIKE</span>
+                                    <span>→</span>
+                                    <span>TERM</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Closing -->
+            <section id="closing" class="text-center py-20 bg-white section-card scroll-mt">
+                <p class="text-2xl font-light text-gray-500 italic mb-8">
+                    "Your dedication ensures ACRP remains a reputable and enjoyable roleplay community."
+                </p>
+                <div class="h-1 w-20 bg-blue-600 mx-auto mb-8"></div>
+                <p class="font-bold text-gray-900">Thank you for your commitment and service.</p>
+                <footer class="mt-20 text-xs text-gray-400 font-medium tracking-widest uppercase">
+                    &copy; 2026 Atlanta City Roleplay — Georgia State
+                </footer>
+            </section>
+
+        </div>
+
+        <!-- Right Column: Navigation Panel -->
+        <aside class="hidden xl:block w-64 h-fit sticky top-28">
+            <div class="p-6 section-card">
+                <h5 class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-6 border-b pb-2">Contents</h5>
+                <nav class="space-y-4 text-sm font-medium">
+                    <span data-target="intro" class="toc-link block text-gray-500 hover:text-blue-600 transition-all duration-200">01. Introduction</span>
+                    <span data-target="purpose" class="toc-link block text-gray-500 hover:text-blue-600 transition-all duration-200">01.1 Purpose & Scope</span>
+                    <span data-target="expectations" class="toc-link block text-gray-500 hover:text-blue-600 transition-all duration-200">02. Core Expectations</span>
+                    <span data-target="organization" class="toc-link block text-gray-500 hover:text-blue-600 transition-all duration-200">03. Staff Structure</span>
+                    <span data-target="moderation" class="toc-link block text-gray-500 hover:text-blue-600 transition-all duration-200">04. Moderation Matrix</span>
+                    <span data-target="events" class="toc-link block text-gray-500 hover:text-blue-600 transition-all duration-200">05. Development</span>
+                    <span data-target="closing" class="toc-link block text-gray-500 hover:text-blue-600 transition-all duration-200">06. Closing</span>
+                </nav>
+            </div>
+        </aside>
+
+    </div>
+
+    <script>
+        // Custom Scroll Handler
+        const handleScrollTo = (e) => {
+            const targetId = e.target.getAttribute('data-target');
+            if (targetId) {
+                const element = document.getElementById(targetId);
+                if (element) {
+                    element.scrollIntoView({ behavior: 'smooth' });
+                }
+            }
+        };
+
+        // Attach listeners to both TOC and Header items
+        document.querySelectorAll('.toc-link, .nav-item').forEach(el => {
+            el.addEventListener('click', handleScrollTo);
+        });
+
+        // Smooth highlighting logic
+        const sections = document.querySelectorAll('section');
+        const tocLinks = document.querySelectorAll('.toc-link');
+        const headerLinks = document.querySelectorAll('.nav-item');
+
+        const updateActiveNav = () => {
+            let current = "";
+            sections.forEach((section) => {
+                const sectionTop = section.offsetTop;
+                if (window.pageYOffset >= sectionTop - 150) {
+                    current = section.getAttribute("id");
+                }
+            });
+
+            tocLinks.forEach((a) => {
+                a.classList.remove("active-nav");
+                if (a.getAttribute("data-target") === current) {
+                    a.classList.add("active-nav");
+                }
+            });
+
+            headerLinks.forEach((a) => {
+                a.style.color = "";
+                const target = a.getAttribute("data-target");
+                if (target === current) {
+                    a.style.color = "#2563eb";
+                }
+            });
+        };
+
+        window.addEventListener('scroll', updateActiveNav);
+        // Initial call to set active state on load
+        updateActiveNav();
+    </script>
+</body>
+</html>
